@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toy Panel Beaters | Panel Beating, Spray Painting &amp; Cosmetic Body Repair — Durban</title>
+  <meta name="description" content="Toy Panel Beaters — Panel Beating, Spray Painting &amp; Cosmetic Body Repair serving Durban &amp; Surrounding Suburbs. From everyday dents and bumper scuffs to full panel resprays — honest, dependable autobody repair on Shepstone Road." />
+  <style>
+    :root {
+      --accent: #991b1b;
+      --accent-dark: #771515;
+      --accent-soft: #f4e8e8;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 76px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Preview Top Banner */
+    .preview-banner {
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 0.85rem;
+      padding: 10px 16px;
+      border-bottom: 2px solid var(--accent);
+    }
+    .preview-banner-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .preview-banner strong { color: #ffffff; }
+    .preview-banner-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      transition: background 0.15s ease;
+    }
+    .preview-banner-btn:hover { background: var(--accent-dark); }
+
+    /* Navigation */
+    .nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .nav-cta:hover { background: var(--accent-dark); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(145deg, #0f172a 0%, #1e293b 55%, var(--accent-dark) 140%);
+      color: #ffffff;
+      padding: 56px 20px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f8fafc;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      max-width: 580px;
+      margin-bottom: 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.12s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-wa { background: var(--whatsapp); color: #ffffff; }
+    .btn-wa:hover { background: var(--whatsapp-dark); }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.2); }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 18px;
+      padding: 24px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+    .hero-info-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      font-size: 0.94rem;
+      color: #e2e8f0;
+    }
+    .hero-info-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .hero-info-label {
+      color: #94a3b8;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: block;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      max-width: 1080px;
+      margin: -26px auto 0;
+      padding: 0 20px;
+      position: relative;
+      z-index: 5;
+    }
+    .trust-grid {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+      padding: 18px 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .trust-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    .section {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 56px 20px 0;
+    }
+    .section-kicker {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .section-desc {
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .service-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .service-card h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Areas + Contact Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .panel h3 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .pill {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .contact-rows {
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .contact-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .contact-key { color: var(--muted); font-weight: 500; }
+    .contact-val { font-weight: 700; text-align: right; word-break: break-word; }
+
+    /* Bonus QR Card Teaser */
+    .qr-teaser {
+      background: linear-gradient(135deg, var(--accent-soft) 0%, #ffffff 100%);
+      border: 1.5px solid var(--accent);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .qr-teaser h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .qr-teaser p {
+      color: var(--muted);
+      max-width: 600px;
+      font-size: 0.96rem;
+    }
+
+    /* Footer */
+    .footer {
+      max-width: 1080px;
+      margin: 56px auto 0;
+      padding: 24px 20px 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Sticky Mobile Action Bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      gap: 10px;
+      z-index: 40;
+      box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
+    }
+    .mobile-bar .btn {
+      flex: 1;
+      padding: 11px 12px;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .split-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .trust-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .mobile-bar { display: flex; }
+      body { padding-bottom: 84px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    <div class="preview-banner-inner">
+      <span>✨ Free Custom Website Preview for <strong>Toy Panel Beaters</strong> — Crafted by ValorianTech (Durban) · Ready to launch on your own .co.za domain</span>
+      <a class="preview-banner-btn" href="./review-card.html">View Free 5-Star Review QR Card →</a>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">TP</span>
+        <span>Toy Panel Beaters</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="mailto:yureshannaidoo@gmail.com?subject=Quote%20Enquiry%20%E2%80%94%20Toy%20Panel%20Beaters" >Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="hero-badge">Durban Autobody Specialists</span>
+          <h1>Clean Panel Beating &amp; Quality Spray Painting in Durban</h1>
+          <p class="hero-sub">From everyday dents and bumper scuffs to full panel resprays — honest, dependable autobody repair on Shepstone Road.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:yureshannaidoo@gmail.com?subject=Quote%20Enquiry%20%E2%80%94%20Toy%20Panel%20Beaters">✉️ Request a Free Quote</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Toy%20Panel%20Beaters%2033%20Shepstone%20Rd%2C%20Durban" target="_blank" rel="noopener">📍 View Directions</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Quick Business Details</h3>
+          <ul class="hero-info-list">
+            <li>
+              <div>
+                <span class="hero-info-label">Service Area</span>
+                <strong>Durban &amp; Surrounding Suburbs</strong>
+              </div>
+            </li>
+            <li><div><span class="hero-info-label">Workshop Address</span><strong>33 Shepstone Rd, Durban</strong></div></li>
+            
+            <li><div><span class="hero-info-label">Email</span><strong>yureshannaidoo@gmail.com</strong></div></li>
+            <li>
+              <div>
+                <span class="hero-info-label">Hours</span>
+                <strong>Mon–Fri 08:00–17:00</strong>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust-grid">
+        <div class="trust-item"><span class="trust-dot">✓</span><span>Experienced Durban Workshop</span></div>
+        <div class="trust-item"><span class="trust-dot">✓</span><span>Clean Colour Matching</span></div>
+        <div class="trust-item"><span class="trust-dot">✓</span><span>Honest Direct Quotes</span></div>
+        <div class="trust-item"><span class="trust-dot">✓</span><span>Private &amp; Minor Fleet Care</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="services">
+      <p class="section-kicker">What We Do</p>
+      <h2 class="section-title">Services Built Around Fast, Reliable Work</h2>
+      <p class="section-desc">Clear communication, honest diagnostics, and dependable workmanship across Durban &amp; Surrounding Suburbs.</p>
+      <div class="services-grid">
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Panel Beating &amp; Straightening</h3><p>Careful metal and panel restoration to bring damaged bodywork back into line.</p></article>
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Automotive Spray Painting</h3><p>Smooth, glossy paint finishes blended cleanly into your existing bodywork.</p></article>
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Scratch &amp; Dent Removal</h3><p>Cost-effective cosmetic repairs for car-park dings and minor scrapes.</p></article>
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Bumper Repair &amp; Respray</h3><p>Fix scuffs, cracks, and peeling clear-coat on front and rear bumpers.</p></article>
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3>Rust &amp; Coastal Touch-Ups</h3><p>Treat early surface rust spots before Durban&#x27;s humid sea air spreads them.</p></article>
+        <article class="service-card"><div class="service-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Direct Workshop Quotes</h3><p>Send photos via email or pop into 33 Shepstone Rd for a straightforward quote.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="areas">
+      <div class="split-grid">
+        <div class="panel">
+          <p class="section-kicker">Coverage</p>
+          <h3>Areas We Service</h3>
+          <p style="color: var(--muted); font-size: 0.95rem;">
+            Proudly serving customers across Durban and surrounding KZN suburbs. Reach out for availability and a fast quote.
+          </p>
+          <div class="pill-wrap">
+            <span class="pill">Durban Central</span>
+            <span class="pill">Berea</span>
+            <span class="pill">Morningside</span>
+            <span class="pill">Umbilo</span>
+            <span class="pill">Durban North</span>
+            <span class="pill">Greater Durban</span>
+          </div>
+        </div>
+
+        <div class="panel" id="contact">
+          <p class="section-kicker">Get In Touch</p>
+          <h3>Book or Request a Quote</h3>
+          <div class="contact-rows">
+            <div class="contact-row"><span class="contact-key">Email</span><span class="contact-val"><a href="mailto:yureshannaidoo@gmail.com">yureshannaidoo@gmail.com</a></span></div>
+            <div class="contact-row"><span class="contact-key">Address</span><span class="contact-val">33 Shepstone Rd, Durban</span></div>
+            <div class="contact-row"><span class="contact-key">Hours</span><span class="contact-val">Mon–Fri 08:00–17:00</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="qr-teaser">
+        <div>
+          <h3>🎁 Bonus Included: Printable 5-Star Google Review QR Card</h3>
+          <p>
+            Every completed job is a chance to rank higher on Google Maps. We designed a ready-to-print QR counter/van card for <strong>Toy Panel Beaters</strong> so happy customers can leave a 5-star review in 5 seconds.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="./review-card.html">Open Printable QR Card →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Toy Panel Beaters · Durban &amp; Surrounding Suburbs</span>
+    <span>Website preview built by <a href="mailto:valoriantech.studio@gmail.com" style="text-decoration: underline;">ValorianTech</a> (Durban)</span>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-primary" href="mailto:yureshannaidoo@gmail.com?subject=Quote%20Enquiry%20%E2%80%94%20Toy%20Panel%20Beaters">✉️ Request Quote</a>
+    <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&query=Toy%20Panel%20Beaters%2033%20Shepstone%20Rd%2C%20Durban" target="_blank" rel="noopener">📍 Directions</a>
+  </div>
+</body>
+</html>
